@@ -19,6 +19,16 @@ TreeK Pro is built for Joomla and Kunena Forum.
 TreeK Pro does not use analytics or send forum posts, user accounts, or browsing activity to TreeK's servers. 
 Buyers provide the URLs of the sites they want to license. When Joomla downloads a Pro update, it sends the site's URL and download key to treek.support to verify access to the package.
 
+## Compatibility
+
+TreeK Free and Pro 3.1.1 support Kunena 7.0.11, 7.1.0, 7.1.1, and 7.1.2 on Joomla 5.4, 6.0, 6.1, and 6.2.
+
+For Kunena 7.1.2, the minimum Joomla versions are 5.4.12, 6.0.4, 6.1.4, and 6.2.2 in the corresponding Joomla series. Kunena 7.1.x requires PHP 8.3 or later.
+
+With Kunena 7.0.11, TreeK supports Joomla 5.4.7 or later on the 5.4 series. With Kunena 7.1.0 or 7.1.1, Joomla 5.4.10 or later is required on that series.
+
+An internet connection is required during installation to download the matching TreeK template files. Reinstall TreeK after updating Kunena.
+
 ## Editions
 
 TreeK is published in two editions:
