@@ -1,5 +1,18 @@
 # Changelog
 
+## 4.1.1
+
+- Automatically include the licensed website address in Joomla Pro update requests while preserving the Download Key.
+
+## 4.1.0
+
+- Add a rich text editor with links, images, attachments and preview in the tree.
+- Add rounded lines, optional branch folding, individual expansion of long posts and Kunena thanks.
+- Highlight other users' new posts by topic when enabled by the administrator.
+- Make the tree window movable, resizable and maximizable; add the **𝐊** button to switch to Kunena.
+- Add administrator settings for post titles, tree controls, action placement and post text size.
+- Open the tree for a topic even when it has no replies; support Kunena 7.1.1–7.1.3.
+
 ## 3.1.1
 
 - Use HTTP response methods for template downloads and compatibility checks on current Joomla versions.

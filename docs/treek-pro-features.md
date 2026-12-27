@@ -13,19 +13,19 @@
 - Open the topic tree from the topics list, for example from Kunena's Recent Topics tab, by clicking the Replies number.
 - Open the topic tree from any post in a topic by clicking the tree button at the end of the post header. The tree opens on the corresponding post row.
 - Return from the tree to the Kunena topic by closing the tree window.
-- Jump directly from a tree row to the corresponding post in the Kunena topic.
+- Use **𝐊** to switch to Kunena for all tasks without changing the TreeK template. The author's name links to their profile when permitted.
 
 ### Replying And Editing In The Tree
 
-- Click **✚** in the post’s row to open the compact form for plain-text replies.
-- Click **✎** to edit a plain-text post in the tree. Posts with formatting, a link, or an attachment open in the full forum editor.
-- The **Subject** field follows the TreeK Pro title settings for replies, including inheritance and suffixes.
+- Click **✚** to reply or **✎** to edit an eligible post in the tree, according to Kunena permissions.
+- Use the rich text editor for formatting, links, images, attachments and preview. The text area grows as needed within a reasonable limit.
+- If post titles are enabled by the administrator, the subject field follows the title settings, including inheritance and suffixes. When disabled, titles and their fields are hidden in the tree; titles remain in Kunena.
 
 ### Tree Window Settings And Options
 
 - The settings window closes after 15 seconds of inactivity by default. Reopen it with **⚙ (Settings)**.
-- Move the settings window by dragging it.
-- Use different grid styles to emphasize the tree structure.
+- Move, resize, maximize and restore the tree window; move the settings window by dragging it.
+- Choose dotted or line grids, with rounded branch lines; collapse and expand branches if the administrator enables the controls.
 - Use vertical and horizontal scrolling for large trees.
 - Keep the topic title visible in the sticky header of the tree window.
 - Show tooltips for TreeK buttons and symbols.
@@ -44,9 +44,14 @@
 ### Showing Post Content In Tree Rows
 
 - Show post text as a tooltip.
-- Show the beginnings of all post texts under the tree rows with Text teaser.
+- Show the beginnings of all post texts under the tree rows with Text teaser, and expand or shorten individual long posts.
 - Show the real visual appearance of the top parts of all posts under the tree rows with Screenshot teaser.
   Screenshot teaser makes it possible to see images and other non-text elements at the beginning of posts and to organize a full forum with indented post structure.
+
+### Thanks and new posts
+
+- Add or remove Kunena thanks using 👍 when permitted; zero counts are hidden.
+- Registered users can see other users' new posts highlighted by topic when the administrator enables the feature. Own posts and edits are not treated as new.
 
 ### Highlighting Important Rows With Comfort Buttons
 
@@ -77,6 +82,10 @@ In topic posts:
 - Subject suffixes provide an advanced system for quickly forming post subjects.
 - Collapsed attachments hides the attachments area when it is not used.
 - 3 action buttons restores the traditional Reply, Quote, and Edit buttons instead of the Action dropdown menu.
+
+## Administrator settings
+
+Administrators can show or hide post titles in the tree, enable branch controls, set post text size, place action buttons and comfort symbols, and configure new-post highlighting and the number of tracked topics. TreeK's monitor reports compatibility and whether integration needs to be restored after a Kunena update.
 
 ## More Information
 

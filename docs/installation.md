@@ -4,13 +4,9 @@ TreeK Pro is installed as a Joomla package.
 
 ## Requirements
 
-TreeK Free and Pro 3.1.1 support Kunena 7.0.11, 7.1.0, 7.1.1, and 7.1.2 on Joomla 5.4, 6.0, 6.1, and 6.2.
+TreeK Free and Pro 4.1.1 support Kunena 7.1.1, 7.1.2 and 7.1.3, with the Joomla and PHP versions required by the respective Kunena version.
 
-For Kunena 7.1.2, the minimum Joomla versions are 5.4.12, 6.0.4, 6.1.4, and 6.2.2 in the corresponding Joomla series. Kunena 7.1.x requires PHP 8.3 or later.
-
-With Kunena 7.0.11, TreeK supports Joomla 5.4.7 or later on the 5.4 series. With Kunena 7.1.0 or 7.1.1, Joomla 5.4.10 or later is required on that series.
-
-An internet connection is required during installation to download the matching TreeK template files. Reinstall TreeK after updating Kunena.
+An internet connection is required during installation to download the matching TreeK template files from treek.support. Reinstall TreeK after updating Kunena.
 
 ## Install TreeK Pro
 
@@ -24,7 +20,7 @@ TreeK Pro requests may include up to two website URLs. These URLs are used to ma
 
 ## After Installation
 
-In Kunena's **Recent Topics** tab, the **Replies** number for topics with responses is clickable and highlighted in color. Clicking this number opens the topic's post tree.
+In Kunena's **Recent Topics** tab, the **Replies** number is clickable, including when a topic has no replies. Clicking this number opens the topic's post tree.
 
 If you have already entered a topic, you can access the post tree by clicking the tree icon located in the header of each post.
 
@@ -37,6 +33,8 @@ settings are preserved.
 
 If Kunena is updated, install or update TreeK Pro again after the Kunena update.
 Kunena updates can replace files that TreeK patches during installation.
+
+For Joomla updates, enter your **Download Key** in **System → Update Sites → TreeK Pro Updates**. TreeK 4.1.1 automatically includes the licensed site address in the update request. The key must correspond to this site.
 
 ## Troubleshooting
 
