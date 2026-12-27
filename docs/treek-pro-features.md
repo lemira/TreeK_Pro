@@ -1,98 +1,79 @@
-# TreeK Pro Features
+# TreeK Pro 4.1.1 features
 
-## Tree Options And Settings In TreeK Pro
+## Tree Creation
 
-### Tree Creation
+Each post has its own row in the tree. Depending on your settings, a row can include the subject, author, post text and action buttons. When you select **Reply**, the original post becomes the parent and your reply becomes its child. TreeK indents each reply to the right of its parent.
 
-- Display the post tree: each post is represented by a row in the tree.
-- A post created with the Reply button is treated as a child post; the post being replied to is treated as its parent.
-- The relationship between a child row and its parent row is shown visually by shifting the child row to the right.
+## Interaction Between Kunena and TreeK
 
-### Interaction Between Kunena And TreeK
+- In a topic list such as **Recent Topics**, click the reply count to open the tree, even when the count is zero.
+- In a Kunena topic, click 🌳 at the end of a post header to open the tree with that post highlighted.
+- Click **K** in the tree header to return to the Kunena topic. Where possible, TreeK takes you straight to the selected post.
 
-- Open the topic tree from the topics list, for example from Kunena's Recent Topics tab, by clicking the Replies number.
-- Open the topic tree from any post in a topic by clicking the tree button at the end of the post header. The tree opens on the corresponding post row.
-- Return from the tree to the Kunena topic by closing the tree window.
-- Use **𝐊** to switch to Kunena for all tasks without changing the TreeK template. The author's name links to their profile when permitted.
+## Replying and editing
 
-### Replying And Editing In The Tree
+Click **✚** to reply or **✎** to edit your own post when Kunena permits it. Switch to **Rich Text** to format a reply, insert links, attach files or add images from your device or a URL. The text area grows as you type, up to a limit. Images appear in the preview and in the posted message.
 
-- Click **✚** to reply or **✎** to edit an eligible post in the tree, according to Kunena permissions.
-- Use the rich text editor for formatting, links, images, attachments and preview. The text area grows as needed within a reasonable limit.
-- If post titles are enabled by the administrator, the subject field follows the title settings, including inheritance and suffixes. When disabled, titles and their fields are hidden in the tree; titles remain in Kunena.
+A reply can have its own subject without changing the topic title. When subjects are hidden, Kunena supplies the subject for new replies. Editing a post preserves its existing hidden subject.
 
-### Tree Window Settings And Options
+Click an author's name to visit their profile when Kunena permits it.
 
-- The settings window closes after 15 seconds of inactivity by default. Reopen it with **⚙ (Settings)**.
-- Move, resize, maximize and restore the tree window; move the settings window by dragging it.
-- Choose dotted or line grids, with rounded branch lines; collapse and expand branches if the administrator enables the controls.
-- Use vertical and horizontal scrolling for large trees.
-- Keep the topic title visible in the sticky header of the tree window.
-- Show tooltips for TreeK buttons and symbols.
-- Use the flat timeline list view, which follows the Kunena post order.
-- Save and restore settings.
-- Export the tree as BBCode, HTML, or text.
-- Apply tree transformations immediately when a setting is changed.
-- Show a topic monitoring notice when a new post is added.
+## Tree Window Settings and Options
 
-### Tree Row Display Settings
+The topic title stays at the top as you scroll. The header includes **K**, the export arrow ➡️ and the settings button ⚙.
 
-- Start a row with Subject + Author, Author + Subject, or Subject.
-- Show date and time.
-- Show post index.
+- Export the tree as BBCode, HTML or plain text.
+- Drag, resize or maximise the window. Scroll vertically and horizontally through large trees.
+- The settings panel opens with the tree and closes automatically after 15 seconds. Click ⚙ to reopen it. You can move the panel within the window. Changes take effect immediately.
+- Choose the dotted grid to emphasise indentation or the line grid to connect replies to their parents with curved lines. If the administrator enables the **+** and **−** buttons, use them to expand and collapse individual branches.
+- Switch to **Flat** view to read posts in chronological order. Hover over the controls for tooltips.
+- Registered users can save and restore their personal settings.
 
-### Showing Post Content In Tree Rows
+While the tree is open, TreeK checks periodically for new posts. When someone else replies, TreeK notifies you and updates the tree. If the administrator enables highlighting, registered users returning in a new session can also see which posts other people have added since their last visit to a tracked topic.
 
-- Show post text as a tooltip.
-- Show the beginnings of all post texts under the tree rows with Text teaser, and expand or shorten individual long posts.
-- Show the real visual appearance of the top parts of all posts under the tree rows with Screenshot teaser.
-  Screenshot teaser makes it possible to see images and other non-text elements at the beginning of posts and to organize a full forum with indented post structure.
+## Tree Row Display Settings
 
-### Thanks and new posts
+- Choose **Subject + Author**, **Author + Subject** or **Subject only** when subjects are enabled.
+- Show or hide the date, time and post number.
+- Click 👍 to thank an author or withdraw your thanks, subject to your Kunena permissions.
 
-- Add or remove Kunena thanks using 👍 when permitted; zero counts are hidden.
-- Registered users can see other users' new posts highlighted by topic when the administrator enables the feature. Own posts and edits are not treated as new.
+## Showing Post Content in Tree Rows
 
-### Highlighting Important Rows With Comfort Buttons
+- Hover over 💬 to read the post in a tooltip.
+- **Text teaser** shows the opening lines of each post. Choose how much text to display.
+- **Screenshot teaser** shows the top of each post as it appears in Kunena, including images and other visual elements. Choose the preview height.
+- In either teaser mode, expand a long post and collapse it again without changing the settings for other posts.
 
-- Highlight the row of the latest post created in the topic. It can be located anywhere in the tree.
-- Highlight active rows, meaning rows currently involved in the user's work.
-- Highlight all rows/posts by a specific author in the tree.
-- Highlight all child rows of a specific post, if they exist.
-- Highlight the parent row of a specific post.
+## Highlighting Important Rows with Comfort Buttons
 
-### Tree Navigation With Comfort Buttons
+TreeK highlights the active post and the latest post, wherever it appears in the tree. Use the comfort buttons to highlight all posts by one author, all direct replies to a post or the parent of a selected reply.
 
-- Jump from a post row to any of its child rows.
-- Jump from a post row to its parent row.
+## Tree Navigation with Comfort Buttons
 
-### Additional Kunena User Interface Comfort Features
+Jump from a post to any of its direct replies, or from a reply to its parent.
 
-These options make the tree more expressive and can slightly speed up forum work.
+## Additional Kunena User Interface Comfort Features
 
-In post creation and editing forms:
+TreeK Pro also offers optional improvements in the regular Kunena forum.
 
-- The post subject can be written freely so that it reflects the meaning of the post.
-- The topic title does not change because of freely chosen post subjects.
-
-In topic posts:
-
-- A parent navigation button is added at the beginning of a post header.
-- Comfort form header clears the subject field so that the user can enter a meaningful custom post subject.
-- Subject suffixes provide an advanced system for quickly forming post subjects.
-- Collapsed attachments hides the attachments area when it is not used.
-- 3 action buttons restores the traditional Reply, Quote, and Edit buttons instead of the Action dropdown menu.
+- Add a button at the start of the post header to jump to the parent post.
+- Start a reply with an empty subject field so you can write a meaningful subject of your own.
+- Use preset suffixes to compose subjects quickly.
+- Collapse the attachments area when it is not in use.
+- Show **Reply**, **Quote** and **Edit** as separate buttons in place of the action menu.
 
 ## Administrator settings
 
-Administrators can show or hide post titles in the tree, enable branch controls, set post text size, place action buttons and comfort symbols, and configure new-post highlighting and the number of tracked topics. TreeK's monitor reports compatibility and whether integration needs to be restored after a Kunena update.
+Choose whether to display post subjects in the tree and its reply and edit forms. Subjects remain visible in Kunena. Enable branch controls, set the post text size and choose where the action buttons and comfort symbols appear.
 
-## More Information
+You can enable new-post highlighting and set how many topics to track per registered user. A user's own posts and edits to existing posts do not count as new. A zero thanks count is hidden.
 
-The meaning of all TreeK options and the ways to use them are described in more detail at:
+After updating Kunena, check the TreeK monitor for compatibility and instructions on restoring the integration.
 
-https://treek.support
+## Demo and request
 
-TreeK Pro can be fully tested on the project site, for example in this forum topic:
+Try TreeK Pro on the [project forum](https://treek.support/forum).
 
-https://treek.support/index.php/forum/examples-of-trees-on-forums/1-example-of-tree
+[Get TreeK Pro](https://treek.support/get-treek-pro) to request a licence for up to two websites.
+
+[Get TreeK Free](https://treek.support/get-treek-free) to use the core tree features free of charge.

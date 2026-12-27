@@ -1,89 +1,48 @@
-# TreeK Pro
+# TreeK Pro 4.1.1
 
-TreeK Pro adds a post tree to Kunena topics. This helps users see the structure of
-responses, switch between related posts, and navigate long discussions without
-losing the context of who replied to whom.
+TreeK Pro turns a Kunena topic on a Joomla site into a discussion tree. Each reply appears under the post it answers. Readers can follow a branch, reply and edit their own posts without leaving the tree.
 
-The settings of the tree window allow the user to see the content of a single
-post or teasers (beginnings) of all posts on the topic at once, choose a
-convenient tree view, immediately receive a message about adding a new post to
-the topic, etc. without leaving the tree window.
+[Try the tree](https://treek.support/index.php/forum/examples-of-trees-on-forums/1-example-of-tree) · [Get TreeK Pro](https://treek.support/get-treek-pro) · [Get TreeK Free](https://treek.support/get-treek-free)
 
-TreeK Pro also includes configurable tools for improving the Kunena post
-interface.
+## Follow a discussion
 
-TreeK Pro 4.1.1 lets you reply and edit posts directly in the tree using a rich text editor with formatting, links, images, attachments and preview. The **𝐊** button switches to Kunena for all tasks without changing the TreeK template.
+Click the reply count in **Recent Topics**, even if it is zero, or click 🌳 beside a post in Kunena. The tree highlights the post you opened. Use **K** to return to Kunena for all tasks without changing the TreeK template.
 
-TreeK Pro is built for Joomla and Kunena Forum.
+- **Read at your own pace.** Scan text excerpts or visual previews with images. Expand a single post, collapse a branch or switch to chronological order.
+- **Join the conversation.** Reply, edit your own posts and give thanks according to Kunena permissions. Switch to **Rich Text** for formatting, links, images, attachments and preview. The editor grows as you type.
+- **Catch up.** The open tree checks for replies and refreshes when someone posts. When highlighting is enabled, registered users can see new posts by others on returning to a tracked topic in a new session.
+- **Keep a copy.** Export the discussion as plain text, HTML or BBCode.
 
-TreeK Pro does not use analytics or send forum posts, user accounts, or browsing activity to TreeK's servers. 
-Buyers provide the URLs of the sites they want to license. When Joomla downloads a Pro update, TreeK automatically includes the site's URL and download key in the request to treek.support to verify access to the package.
+Administrators can hide subjects in the tree and its forms while keeping them in Kunena. They can also adjust the post font size, button positions, branch controls and the number of topics tracked per user.
 
-## Compatibility
+## Editions and updates
 
-TreeK Free and Pro 4.1.1 support Kunena 7.1.1, 7.1.2 and 7.1.3, with the Joomla and PHP versions required by the respective Kunena version.
+[TreeK Free](https://treek.support/get-treek-free) includes the tree, chronological view, text excerpts, basic replies and editing, and text export. Pro adds the rich text editor, screenshot previews, individual post expansion, branch folding, thanks, new-post highlighting and more controls for administrators.
 
-An internet connection is required during installation to download the matching TreeK template files from treek.support. Reinstall TreeK after updating Kunena.
+A [TreeK Pro licence](https://treek.support/get-treek-pro) covers up to two websites. Site URLs are used for downloads, updates and support.
 
-## Editions
+## Requirements
 
-TreeK is published in two editions:
+TreeK Pro 4.1.1 supports **Kunena 7.1.1, 7.1.2 and 7.1.3**. Use the Joomla and PHP versions required by your Kunena release. The compact installer needs internet access to download the matching template files from treek.support.
 
-- **TreeK Free**: a usable free edition with the topic tree, basic settings,
-  post text teaser, text export, and parent-post navigation.
-- **TreeK Pro**: adds a rich text editor, rounded lines, optional branch folding,
-  individual expansion of long posts, thanks, new-post highlighting, screenshot
-  teasers, and a movable and resizable window. Administrators can configure post
-  titles, controls, font size and new-post tracking.
-
-The Free edition does not contain Pro implementation code.
-
-## Test And Request
-
-TreeK Pro can be fully tested on the project site, for example in this forum topic:
-
-https://treek.support/index.php/forum/examples-of-trees-on-forums/1-example-of-tree
-
-Details and TreeK Pro requests are available at:
-
-https://treek.support
-
-TreeK Pro requests may include up to two website URLs. These URLs are used to manage paid downloads, update access, and support records.
+After updating Kunena, check the TreeK compatibility and integration monitor and reinstall the compatible TreeK package to restore the integration. Work on Kunena 8 RC1 is experimental.
 
 ## Documentation
 
 - [Installation](docs/installation.md)
-- [TreeK Pro Features](docs/treek-pro-features.md)
+- [TreeK Pro features and administrator settings](docs/treek-pro-features.md)
 - [Changelog](docs/changelog.md)
+- [Joomla Extensions Directory](https://extensions.joomla.org/extension/communication/forum-add-ons-autonomous/treek-pro/)
+- [Examples and support forum](https://treek.support/forum)
 
-## Project Site
+## Privacy and repository contents
 
-The public demo and support site is:
+TreeK Pro does not use analytics or send forum posts, user accounts or browsing activity to TreeK servers. When Joomla downloads a Pro update, TreeK automatically includes the site's URL and download key in the request to treek.support to verify access.
 
-https://treek.support
+This repository contains public documentation only. Source code, Pro installation packages and internal build tools are kept separately.
 
-It contains feature descriptions for full (Pro) TreeK Edition,
-screenshots/slides, forum examples, and a feedback forum.
+## Support and licence
 
-## Repository Scope
+You can [support the project via PayPal](https://paypal.me/lemiratGiCh).
 
-This repository is the public information home for TreeK Pro.
-
-It intentionally does not contain:
-
-- TreeK source code;
-- TreeK Pro installation packages;
-- internal build scripts or private packaging assets.
-
-## Support
-
-If you like this project, you can make a donation via PayPal:
-
-[https://paypal.me/lemiratGiCh](https://paypal.me/lemiratGiCh)
-
-## License
-
-TreeK Pro is distributed under the GNU General Public License v3.0. See
-[LICENSE](LICENSE).
-
-
+TreeK Pro is distributed under the [GNU General Public License v3.0](LICENSE).
