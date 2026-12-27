@@ -12,22 +12,18 @@ the topic, etc. without leaving the tree window.
 TreeK Pro also includes configurable tools for improving the Kunena post
 interface.
 
-TreeK Pro 3.1.0 lets you reply and edit your own plain-text posts in the discussion tree. The compact form includes a **Subject** field and follows your title settings, including inheritance and suffixes. Use **F (Open in forum)** to continue in the full Kunena editor.
+TreeK Pro 4.1.1 lets you reply and edit posts directly in the tree using a rich text editor with formatting, links, images, attachments and preview. The **𝐊** button switches to Kunena for all tasks without changing the TreeK template.
 
 TreeK Pro is built for Joomla and Kunena Forum.
 
 TreeK Pro does not use analytics or send forum posts, user accounts, or browsing activity to TreeK's servers. 
-Buyers provide the URLs of the sites they want to license. When Joomla downloads a Pro update, it sends the site's URL and download key to treek.support to verify access to the package.
+Buyers provide the URLs of the sites they want to license. When Joomla downloads a Pro update, TreeK automatically includes the site's URL and download key in the request to treek.support to verify access to the package.
 
 ## Compatibility
 
-TreeK Free and Pro 3.1.1 support Kunena 7.0.11, 7.1.0, 7.1.1, and 7.1.2 on Joomla 5.4, 6.0, 6.1, and 6.2.
+TreeK Free and Pro 4.1.1 support Kunena 7.1.1, 7.1.2 and 7.1.3, with the Joomla and PHP versions required by the respective Kunena version.
 
-For Kunena 7.1.2, the minimum Joomla versions are 5.4.12, 6.0.4, 6.1.4, and 6.2.2 in the corresponding Joomla series. Kunena 7.1.x requires PHP 8.3 or later.
-
-With Kunena 7.0.11, TreeK supports Joomla 5.4.7 or later on the 5.4 series. With Kunena 7.1.0 or 7.1.1, Joomla 5.4.10 or later is required on that series.
-
-An internet connection is required during installation to download the matching TreeK template files. Reinstall TreeK after updating Kunena.
+An internet connection is required during installation to download the matching TreeK template files from treek.support. Reinstall TreeK after updating Kunena.
 
 ## Editions
 
@@ -35,9 +31,10 @@ TreeK is published in two editions:
 
 - **TreeK Free**: a usable free edition with the topic tree, basic settings,
   post text teaser, text export, and parent-post navigation.
-- **TreeK Pro**: adds workflow and comfort features such as screenshot teaser,
-  flat view, comfort symbols, BBCode/HTML export of tree, topic monitoring, and
-  extended forum-view controls.
+- **TreeK Pro**: adds a rich text editor, rounded lines, optional branch folding,
+  individual expansion of long posts, thanks, new-post highlighting, screenshot
+  teasers, and a movable and resizable window. Administrators can configure post
+  titles, controls, font size and new-post tracking.
 
 The Free edition does not contain Pro implementation code.
 
@@ -88,4 +85,5 @@ If you like this project, you can make a donation via PayPal:
 
 TreeK Pro is distributed under the GNU General Public License v3.0. See
 [LICENSE](LICENSE).
+
 
