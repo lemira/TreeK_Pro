@@ -6,7 +6,7 @@ TreeK Pro turns a Kunena topic on a Joomla site into a discussion tree. Each rep
 
 ## Follow a discussion
 
-Click the reply count in **Recent Topics**, even if it is zero, or click 🌳 beside a post in Kunena. The tree highlights the post you opened. Use **K** to return to Kunena for all tasks without changing the TreeK template.
+Click the reply count in **Recent Topics**, even if it is zero, or click 🌳 at the end of a post header. The tree highlights the post you opened. Use **K** to return to Kunena for all tasks without changing the TreeK template.
 
 - **Read at your own pace.** Scan text excerpts or visual previews with images. Expand a single post, collapse a branch or switch to chronological order.
 - **Join the conversation.** Reply, edit your own posts and give thanks according to Kunena permissions. Switch to **Rich Text** for formatting, links, images, attachments and preview. The editor grows as you type.
@@ -29,6 +29,7 @@ After updating Kunena, check the TreeK compatibility and integration monitor and
 
 ## Documentation
 
+- [TreeK Pro 4.1.1 – Illustrated Guide](https://treek.support/treek-guide-411.html)
 - [Installation](docs/installation.md)
 - [TreeK Pro features and administrator settings](docs/treek-pro-features.md)
 - [Changelog](docs/changelog.md)
