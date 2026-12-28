@@ -34,7 +34,7 @@ settings are preserved.
 If Kunena is updated, install or update TreeK Pro again after the Kunena update.
 Kunena updates can replace files that TreeK patches during installation.
 
-For Joomla updates, enter your **Download Key** in **System → Update Sites → TreeK Pro Updates**. TreeK 4.1.1 automatically includes the licensed site address in the update request. The key must correspond to this site.
+For Joomla updates, enter your **Download Key** in **System → Update Sites → TreeK Pro Updates**. Current TreeK Pro 4 packages automatically include the licensed site address in the update request. The key must correspond to this site.
 
 ## Troubleshooting
 
