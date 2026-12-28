@@ -1,4 +1,4 @@
-# TreeK Pro 4.1.1 features
+# TreeK Pro 4 features
 
 ## Tree Creation
 
@@ -9,6 +9,10 @@ Each post has its own row in the tree. Depending on your settings, a row can inc
 - In a topic list such as **Recent Topics**, click the reply count to open the tree, even when the count is zero.
 - In a Kunena topic, click 🌳 at the end of a post header to open the tree with that post highlighted.
 - Click **K** in the tree header to return to the Kunena topic. Where possible, TreeK takes you straight to the selected post.
+
+## Topic subscriptions
+
+When Kunena allows topic subscriptions, 🔔 is gold if you are subscribed and grey otherwise. Click it in the tree header or reply form to change your subscription immediately. Both buttons stay in sync, even if you cancel your reply.
 
 ## Replying and editing
 

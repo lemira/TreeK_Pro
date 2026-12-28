@@ -1,4 +1,4 @@
-# TreeK Pro 4.1.1
+# TreeK Pro 4
 
 TreeK Pro turns a Kunena topic on a Joomla site into a discussion tree. Each reply appears under the post it answers. Readers can follow a branch, reply and edit their own posts without leaving the tree.
 
@@ -10,6 +10,7 @@ Click the reply count in **Recent Topics**, even if it is zero, or click 🌳 at
 
 - **Read at your own pace.** Scan text excerpts or visual previews with images. Expand a single post, collapse a branch or switch to chronological order.
 - **Join the conversation.** Reply, edit your own posts and give thanks according to Kunena permissions. Switch to **Rich Text** for formatting, links, images, attachments and preview. The editor grows as you type.
+- **Manage topic notifications.** Click 🔔 in the tree header or reply form to subscribe or unsubscribe without posting.
 - **Catch up.** The open tree checks for replies and refreshes when someone posts. When highlighting is enabled, registered users can see new posts by others on returning to a tracked topic in a new session.
 - **Keep a copy.** Export the discussion as plain text, HTML or BBCode.
 
@@ -23,13 +24,13 @@ A [TreeK Pro licence](https://treek.support/get-treek-pro) covers up to two webs
 
 ## Requirements
 
-TreeK Pro 4.1.1 supports **Kunena 7.1.1, 7.1.2 and 7.1.3**. Use the Joomla and PHP versions required by your Kunena release. The compact installer needs internet access to download the matching template files from treek.support.
+TreeK Pro 4 supports **Kunena 7.1.1, 7.1.2 and 7.1.3**. Use the Joomla and PHP versions required by your Kunena release. The compact installer needs internet access to download the matching template files from treek.support.
 
 After updating Kunena, check the TreeK compatibility and integration monitor and reinstall the compatible TreeK package to restore the integration. Work on Kunena 8 RC1 is experimental.
 
 ## Documentation
 
-- [TreeK Pro 4.1.1 – Illustrated Guide](https://treek.support/treek-guide-411.html)
+- [TreeK Pro 4 – Illustrated Guide](https://treek.support/treek-guide-411.html)
 - [Installation](docs/installation.md)
 - [TreeK Pro features and administrator settings](docs/treek-pro-features.md)
 - [Changelog](docs/changelog.md)
