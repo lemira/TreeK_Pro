@@ -17,7 +17,7 @@ Administrators can hide subjects in the tree and its forms while keeping them in
 
 ## Editions and updates
 
-[TreeK Free](https://treek.support/get-treek-free) includes the tree, chronological view, text excerpts, basic replies and editing, and text export. Pro adds the rich text editor, screenshot previews, individual post expansion, branch folding, thanks, new-post highlighting and more controls for administrators.
+[TreeK Free](https://treek.support/get-treek-free) includes the tree, text excerpts, basic replies and editing, and text export. Pro adds the chronological list, the rich text editor, screenshot previews, individual post expansion, branch folding, thanks, new-post highlighting and more controls for administrators.
 
 A [TreeK Pro licence](https://treek.support/get-treek-pro) covers up to two websites. Site URLs are used for downloads, updates and support.
 
