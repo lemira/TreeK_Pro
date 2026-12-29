@@ -24,6 +24,10 @@ Administrators can hide subjects in the tree and its forms while keeping them in
 
 A [TreeK Pro licence](https://treek.support/get-treek-pro) covers up to two websites. Site URLs are used for downloads, updates and support.
 
+**TreeK Pro 4.1.3** · `pkg_treek_pro.zip`
+
+SHA-256: `0dcec43f557b481068b00b4e71f631074db9a6987360f2122753ec7040226fc3`
+
 ## Requirements
 
 TreeK Pro 4 supports **Kunena 7.1.1, 7.1.2 and 7.1.3**. Use the Joomla and PHP versions required by your Kunena release. The compact installer needs internet access to download the matching template files from treek.support.
