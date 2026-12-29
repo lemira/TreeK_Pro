@@ -8,6 +8,8 @@ TreeK Pro turns a Kunena topic on a Joomla site into a discussion tree. Each rep
 
 Click the reply count in **Recent Topics**, even if it is zero, or click 🌳 at the end of a post header. The tree highlights the post you opened. Use **K** to return to Kunena for all tasks without changing the TreeK template.
 
+On phones and tablets, tap the reply count to open the tree. It appears before the topic title on narrow screens and in the **Replies** column after the title on wider screens.
+
 - **Read at your own pace.** Scan text excerpts or visual previews with images. Expand a single post, collapse a branch or switch to chronological order.
 - **Join the conversation.** Reply, edit your own posts and give thanks according to Kunena permissions. Switch to **Rich Text** for formatting, links, images, attachments and preview. The editor grows as you type.
 - **Manage topic notifications.** Click 🔔 in the tree header or reply form to subscribe or unsubscribe without posting.

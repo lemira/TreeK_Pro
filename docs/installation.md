@@ -22,6 +22,8 @@ TreeK Pro requests may include up to two website URLs. These URLs are used to ma
 
 In Kunena's **Recent Topics** tab, the **Replies** number is clickable, including when a topic has no replies. Clicking this number opens the topic's post tree.
 
+On phones and tablets, tap the reply count to open the tree. It appears before the topic title on narrow screens and in the **Replies** column after the title on wider screens.
+
 If you have already entered a topic, you can access the post tree by clicking the tree icon located in the header of each post.
 
 The settings window closes after 15 seconds of inactivity by default. Reopen it with **⚙ (Settings)**.
